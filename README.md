@@ -1,16 +1,57 @@
-# React + Vite
+# 🎟️ Tecboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação front-end em **React** para cadastrar e visualizar eventos de tecnologia, organizados por tema.
 
-Currently, two official plugins are available:
+🔗 **Deploy:** https://anthony-tecboard.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Funcionalidades
 
-## React Compiler
+- Formulário para criar um evento com nome, imagem de capa, data e tema
+- Eventos agrupados por tema: front-end, back-end, devops, inteligência artificial, data science e cloud
+- Um tema só aparece na tela quando tem pelo menos um evento cadastrado
+- Cards de evento com capa, tema, data, título e descrição
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧰 Tecnologias
 
-## Expanding the ESLint configuration
+- React 19 (componentes funcionais e `useState`)
+- JavaScript (ES6+)
+- Vite
+- CSS
+- ESLint
+- Deploy na Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧱 Estrutura
+
+```
+src/
+├── components/   # Banner, FormularioDeEvento, CardEvento, Tema e campos do formulário
+├── App.jsx       # estado dos eventos, lista de temas e agrupamento por tema
+└── main.jsx      # ponto de entrada
+```
+
+## 🚀 Como rodar
+
+Pré-requisito: Node.js 20 ou mais recente.
+
+```bash
+git clone https://github.com/Falandimho/tecboard.git
+cd tecboard
+npm install
+npm run dev
+```
+
+A aplicação abre em http://localhost:5173.
+
+## 📚 O que pratiquei
+
+- Componentização e reaproveitamento de componentes
+- Comunicação entre componentes via props e callbacks
+- Estado com `useState` e renderização de listas com `map` e `filter`
+- Formulários controlados
+- Deploy contínuo na Vercel
+
+Projeto desenvolvido durante a formação React da Alura.
+
+---
+
+👨‍💻 **Anthony Emanuel Lacerda** · [LinkedIn](https://www.linkedin.com/in/anthony-lacerda) · [GitHub](https://github.com/Falandimho)
